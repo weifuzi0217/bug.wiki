@@ -6,9 +6,9 @@
 2、用户管理
 2.1、用户表(TB_USER)
 
-用户ID|用户名| 登陆名|登陆密码|手机号|邮箱|创建时间|头像|用户等级|用户积分
-
-USER_ID|USER_NAME|LONG_NAME|PASS_WORD|PHOME_NO|E_MAIL|CREATE_DATE|HEAD_IMAGE|USER_LEAVE|INTEGRAL
+|用户ID|用户名| 登陆名|登陆密码|手机号|邮箱|创建时间|头像|用户等级|用户积分
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|USER_ID|USER_NAME|LONG_NAME|PASS_WORD|PHOME_NO|E_MAIL|CREATE_DATE|HEAD_IMAGE|USER_LEAVE|INTEGRAL|
 
 2.3、用户注册
 
