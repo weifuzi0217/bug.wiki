@@ -53,6 +53,19 @@ GC_ID|GOODS_ID|CATEGORY_ID
 
 3.3.3、分类删除
 
+3.4、数据字典
+3.4.1、数据字典表（TB_DICTIONARY）
+
+字典ID|字典编码 字段名称 字段描述 字段级别 上级字典
+
+DIC_ID|DIC_NO|DIC_NAME|DIC_NOTE|DIC_LEAVE|DIC_SUPER
+
+3.4.2、数据字典新增
+
+3.4.3、数据字典修改
+
+3.4.4、数据字段删除
+
 
 
 
